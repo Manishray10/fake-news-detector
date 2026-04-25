@@ -1,0 +1,6 @@
+{
+  "name": "Veritas: Fake News Detector",
+  "description": "An AI-powered application that analyzes news articles for credibility, bias, and factual accuracy using advanced machine learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
